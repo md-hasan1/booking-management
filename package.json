@@ -54,7 +54,7 @@
     "luxon": "^3.7.2",
     "mongodb": "^6.8.0",
     "morgan": "^1.10.1",
-    "multer": "^1.4.5-lts.1",
+    "multer": "^2.5.0",
     "multer-storage-cloudinary": "^4.0.0",
     "node-cron": "^3.0.3",
     "node-fetch": "^3.3.2",
